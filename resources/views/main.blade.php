@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="{{('css/main.css')}}">
     <title>Beranda</title>
 </head>
 <body>
@@ -13,7 +12,7 @@
     </div>
 
     <div class="nav-right">
-      <nav class="navbar">
+      <nav class="hover-underline-animation">
         <a href="about">About</a>
         <a href="gallery">Gallery</a>
         <a href="users">Users</a>
